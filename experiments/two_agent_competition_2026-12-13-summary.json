@@ -1,0 +1,91 @@
+{
+  "experiment": "two-agent-reciprocal-memory-competition",
+  "date": "2026-12-13",
+  "status": "EXECUTED_LOCALLY",
+  "parameters": {
+    "grid": "9x9",
+    "barrier_column": 4,
+    "passages": [
+      1,
+      7
+    ],
+    "start": [
+      4,
+      0
+    ],
+    "goal": [
+      4,
+      8
+    ],
+    "noise_scale": 0.18,
+    "decay": 0.94,
+    "alpha": 0.6,
+    "noisy_episodes": 80,
+    "post_noise_episodes": 40,
+    "main_seeds_per_mode": 200
+  },
+  "main_results": {
+    "none": {
+      "n": 200,
+      "pre_distance_mean": 0.8388847505,
+      "post_distance_mean": 0,
+      "post_persistence_mean": 0,
+      "unique_edges_last20_post_mean": 14
+    },
+    "self": {
+      "n": 200,
+      "pre_distance_mean": 0.8501498235,
+      "post_distance_mean": 0.8736030355,
+      "post_persistence_mean": 0.853026696,
+      "unique_edges_last20_post_mean": 101.055
+    },
+    "competition": {
+      "n": 200,
+      "pre_distance_mean": 1,
+      "post_distance_mean": 1,
+      "post_persistence_mean": 1,
+      "unique_edges_last20_post_mean": 28.07
+    },
+    "shared_positive": {
+      "n": 200,
+      "pre_distance_mean": 0.05517025,
+      "post_distance_mean": 0,
+      "post_persistence_mean": 0,
+      "unique_edges_last20_post_mean": 14
+    }
+  },
+  "competition_interventions": {
+    "frozen_memory_zero_noise_disjoint_runs": 200,
+    "total_runs": 200,
+    "memory_cleared_zero_noise_disjoint_runs": 0,
+    "corridor_assignment": {
+      "A_row7_B_row1": 103,
+      "A_row1_B_row7": 97
+    }
+  },
+  "parameter_sweep": {
+    "alpha": [
+      0.1,
+      0.3,
+      0.6,
+      1
+    ],
+    "decay": [
+      0.85,
+      0.94,
+      0.99
+    ],
+    "seeds_per_configuration": 100,
+    "configurations": 12,
+    "total_runs": 1200,
+    "all_configurations_post_distance_mean": 1,
+    "all_configurations_fraction_gt_0_5": 1
+  },
+  "conclusion": "In this fixed two-corridor topology, reciprocal memory of the other agent's used edges plus symmetric congestion avoidance produced persistent disjoint routes. Scope limited to this constructed model.",
+  "caveats": [
+    "Two strategically useful corridors make route separation easy.",
+    "Noise breaks exact initial symmetry.",
+    "Reciprocal agent-indexed memories differ from one undifferentiated shared-memory pool.",
+    "No claim about cognition, consciousness, light, matter, or universal laws."
+  ]
+}
