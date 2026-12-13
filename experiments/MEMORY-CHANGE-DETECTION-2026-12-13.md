@@ -36,7 +36,7 @@ Each context owns its own active rule and bounded evidence queue. When at least 
 | Two interleaved stable contexts | 500 | 100% accuracy; no cross-context adaptation |
 | A changes while B remains stable, interleaved | 500 | A change detected in 100%; mean delay 13.092 global steps; B accuracy 100% |
 
-Detailed per-run data and aggregate metrics are stored in the adjacent CSV and JSON files.
+Aggregate metrics are stored in the adjacent CSV and JSON files. The Python script can regenerate the full per-run CSV locally.
 
 ## Interpretation
 Old rules can remain archived while only the active rule drives current predictions. Change detection is local to a context. Persistent mismatch can move an old rule into history and activate a new one. A returning regime can be detected as another change.
