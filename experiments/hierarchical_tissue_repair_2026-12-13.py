@@ -69,7 +69,7 @@ def run(seed,condition):
             units=clique_units(W)
             te=sum(1 for a in range(len(units)) for b in range(a+1,len(units)) if np.any(W[np.ix_(units[a],units[b])]>=.2))
             cov=len(set(int(x) for g in units for x in g))/N
-            rows.append((t,len(units),cov,te,int(np.count_nonzero(np.triu(W,1)>=.5)))
+            rows.append((t,len(units),cov,te,int(np.count_nonzero(np.triu(W,1)>=.5))))
     return pd.DataFrame(rows,columns=["step","nodes","coverage","tissue_edges","strong_links"])
 
 def main():
