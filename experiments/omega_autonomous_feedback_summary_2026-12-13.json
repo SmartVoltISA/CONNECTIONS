@@ -1,0 +1,94 @@
+{
+  "status": "executed_phenomenological_toy_model",
+  "cases": [
+    {
+      "case": "low_coupling_full_feedback",
+      "coupling": 0.15,
+      "spin_pre_disturbance": 0.73467,
+      "spin_final": 0.77226,
+      "spin_change": 0.0376,
+      "R_pre": 0.5395,
+      "R_final": 0.52279,
+      "P_pre": 0.22723,
+      "P_final": 0.22725,
+      "mean_spin_output": 0.00021,
+      "finite_and_bounded": true
+    },
+    {
+      "case": "medium_coupling_full_feedback",
+      "coupling": 0.8,
+      "spin_pre_disturbance": 0.70336,
+      "spin_final": 0.71836,
+      "spin_change": 0.015,
+      "R_pre": 0.54256,
+      "R_final": 0.52599,
+      "P_pre": 0.35397,
+      "P_final": 0.35747,
+      "mean_spin_output": 0.00149,
+      "finite_and_bounded": true
+    },
+    {
+      "case": "high_coupling_full_feedback",
+      "coupling": 1.8,
+      "spin_pre_disturbance": 0.63618,
+      "spin_final": 0.61301,
+      "spin_change": -0.02318,
+      "R_pre": 0.54858,
+      "R_final": 0.53025,
+      "P_pre": 0.49807,
+      "P_final": 0.46547,
+      "mean_spin_output": 0.00353,
+      "finite_and_bounded": true
+    },
+    {
+      "case": "medium_coupling_fixed_boundary",
+      "coupling": 0.8,
+      "spin_pre_disturbance": 0.69421,
+      "spin_final": 0.69958,
+      "R_pre": 0.8,
+      "R_final": 0.8,
+      "P_pre": 0.5,
+      "P_final": 0.5,
+      "mean_spin_output": 0.00194,
+      "finite_and_bounded": true
+    },
+    {
+      "case": "medium_coupling_no_disturbance",
+      "coupling": 0.8,
+      "spin_pre_disturbance": 0.70336,
+      "spin_final": 0.7191,
+      "R_pre": 0.54256,
+      "R_final": 0.52564,
+      "P_pre": 0.35397,
+      "P_final": 0.35781,
+      "mean_spin_output": 0.00147,
+      "finite_and_bounded": true
+    },
+    {
+      "case": "zero_spin_extraction_control",
+      "coupling": 0,
+      "spin_pre_disturbance": 0.73998,
+      "spin_final": 0.78084,
+      "spin_change": 0.04086,
+      "R_pre": 0.53902,
+      "R_final": 0.52228,
+      "P_pre": 0.19528,
+      "P_final": 0.19154,
+      "mean_spin_output": 0,
+      "finite_and_bounded": true
+    }
+  ],
+  "disturbance_recovery": {
+    "spin": 115,
+    "plasma": 123,
+    "permeability": 160,
+    "boundary_radius": 181.5
+  },
+  "caveats": [
+    "phenomenological toy model, not GR/MHD",
+    "dimensionless illustrative coefficients",
+    "center is a scalar proxy",
+    "no quantum information",
+    "bounded trajectories do not prove physical stability"
+  ]
+}
