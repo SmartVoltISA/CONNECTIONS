@@ -1,0 +1,16 @@
+mode,post_policy,nodes,coverage,tissue_edges,strong_links,identity
+cascade_node,adaptive,2.80,0.341667,2.25,24.05,0.189185
+cascade_node,frozen,0.80,0.081667,0.20,8.40,0.381111
+cascade_node,no_new_links_decay,0.05,0.005000,0.00,0.70,0.025000
+damage_tissue_25pct,adaptive,3.05,0.418333,2.25,27.05,0.419534
+damage_tissue_25pct,frozen,0.90,0.093333,0.05,9.10,0.541111
+damage_tissue_25pct,no_new_links_decay,0.05,0.005000,0.00,1.00,0.025000
+isolate_node,adaptive,3.20,0.403333,2.50,26.75,0.574352
+isolate_node,frozen,1.55,0.163333,0.20,11.15,0.994444
+isolate_node,no_new_links_decay,0.05,0.005000,0.00,1.20,0.025000
+remove_internal_keep_external,adaptive,3.25,0.425000,2.40,29.85,0.426241
+remove_internal_keep_external,frozen,0.90,0.095000,0.30,11.00,0.433889
+remove_internal_keep_external,no_new_links_decay,0.05,0.005000,0.00,0.75,0.025000
+sham,adaptive,3.10,0.420000,2.00,29.30,0.443823
+sham,frozen,1.55,0.163333,0.50,11.75,1.000000
+sham,no_new_links_decay,0.05,0.005000,0.00,1.20,0.025000
