@@ -1,0 +1,7 @@
+scenario,runs,mean_accuracy,mean_accuracy_A,mean_accuracy_B,false_adaptation_runs,mean_detection_delay_steps,mean_return_detection_delay_steps
+stable,500,1.0,1.0,,0,,
+transient,500,0.9992666667,0.9992666667,,8,,
+abrupt,500,0.9576888889,0.9576888889,,0,6.616,
+recurrent,500,0.9167555556,0.9167555556,,0,6.616,6.368
+context_interleave,500,1.0,1.0,1.0,0,,
+local_shift_interleave,500,0.9580777778,0.9161555556,1.0,0,13.092,
