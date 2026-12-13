@@ -1,0 +1,24 @@
+{
+  "benchmark": "gradual context drift and memory revalidation",
+  "synthetic_only": true,
+  "seed_count_per_cell": 1000,
+  "steps_per_run": 300,
+  "noise_levels": [0.05, 0.1, 0.15],
+  "configurations": [
+    {"window": 8, "threshold_fraction": 0.75, "threshold_count": 6},
+    {"window": 8, "threshold_fraction": 0.875, "threshold_count": 7},
+    {"window": 16, "threshold_fraction": 0.75, "threshold_count": 12},
+    {"window": 16, "threshold_fraction": 0.875, "threshold_count": 14}
+  ],
+  "drift_lengths": [20, 60, 120],
+  "transient_durations": [5, 10, 15],
+  "aggregate_rows": 84,
+  "key_findings": {
+    "strict_16_of_16_resists_10_step_transient_at_5pct_noise": 0.0,
+    "strict_16_of_16_resists_10_step_transient_at_15pct_noise": 0.005,
+    "strict_16_of_16_120_step_drift_delay_at_5pct_noise": 44.737,
+    "strict_16_of_16_120_step_drift_controller_error_at_5pct_noise": 0.2485388888888889
+  },
+  "interpretation": "Longer windows and stricter thresholds suppress transient-triggered adaptation but increase lag under gradual drift. No single threshold is optimal for all disturbance durations and drift rates.",
+  "reproduction": "python memory_gradual_drift_2026-12-13.py"
+}
