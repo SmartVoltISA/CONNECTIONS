@@ -1,0 +1,12 @@
+policy,parameter,post_change_error_fraction,stable_correct_retrieval_step
+no_decay,,1.00,
+exponential,5,0.03,4
+exponential,10,0.06,7
+exponential,20,0.13,14
+exponential,40,0.26,27
+exponential,80,0.43,44
+window,5,0.02,3
+window,10,0.05,6
+window,20,0.10,11
+window,40,0.20,21
+window,80,0.40,41
