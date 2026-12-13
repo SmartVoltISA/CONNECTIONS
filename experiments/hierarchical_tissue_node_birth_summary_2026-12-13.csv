@@ -1,0 +1,4 @@
+post_mode,nodes,coverage,tissue_edges,new_location_nodes,old_like_nodes,target_site_rebuilt_nodes,mean_old_jaccard,target_member_recovery
+frozen,1.100,0.113333,0.433333,0.000,1.100,0,0.600,0.006667
+full,3.133333,0.502222,3.000,2.300,0.466667,0,0.160878,0.199444
+no_closure,0.200,0.021111,0.000,0.066667,0.133333,0,0.133333,0.000
