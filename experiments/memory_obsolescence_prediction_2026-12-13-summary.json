@@ -1,0 +1,48 @@
+{
+  "benchmark": "memory rule obsolescence early warning",
+  "synthetic_only": true,
+  "parameters": {
+    "seeds_per_scenario": 1000,
+    "steps": 220,
+    "noise": 0.05,
+    "window": 32,
+    "slope_threshold": -0.008,
+    "forecast_horizon": 30,
+    "persistence": 8
+  },
+  "scenarios": [
+    {
+      "scenario": "gradual",
+      "runs": 1000,
+      "predictive_warning_rate": 0.372,
+      "reactive_switch_rate": 1,
+      "predictive_false_warning_rate": 0,
+      "reactive_false_switch_rate": 0,
+      "mean_predictive_warning_step": 80.85215053763442,
+      "mean_reactive_switch_step": 115.488,
+      "mean_predictive_lead": 29.147849462365592
+    },
+    {
+      "scenario": "stable",
+      "runs": 1000,
+      "predictive_warning_rate": 0.078,
+      "reactive_switch_rate": 0,
+      "predictive_false_warning_rate": 0.078,
+      "reactive_false_switch_rate": 0,
+      "mean_predictive_warning_step": 110.21794871794872,
+      "mean_reactive_switch_step": null,
+      "mean_predictive_lead": null
+    },
+    {
+      "scenario": "transient",
+      "runs": 1000,
+      "predictive_warning_rate": 0.074,
+      "reactive_switch_rate": 0.944,
+      "predictive_false_warning_rate": 0.074,
+      "reactive_false_switch_rate": 0.944,
+      "mean_predictive_warning_step": 121.45945945945945,
+      "mean_reactive_switch_step": 100.33262711864407,
+      "mean_predictive_lead": null
+    }
+  ]
+}
