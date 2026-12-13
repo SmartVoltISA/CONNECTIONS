@@ -1,0 +1,5 @@
+step,mean_v,sd_v,max_v,center_count,case
+250,0.020152,0.070952,0.489209,9,distributed_seeds
+500,0.020299,0.066677,0.367230,9,distributed_seeds
+750,0.021680,0.068000,0.380000,10,distributed_seeds
+1000,0.026749,0.075591,0.400942,11,distributed_seeds
