@@ -1,0 +1,5 @@
+condition,emergent_nodes,node_coverage,largest_node_fraction,tissue_edges,strong_links,mean_link_weight
+full,1.993333,0.252444,0.115000,2.113333,18.940000,0.092203
+neither,0.106667,0.010667,0.007778,0.040000,8.183333,0.088706
+no_tissue_feedback,1.943333,0.234222,0.100111,1.880000,17.383333,0.090235
+no_triadic_closure,0.106667,0.010667,0.007778,0.040000,8.190000,0.088710
