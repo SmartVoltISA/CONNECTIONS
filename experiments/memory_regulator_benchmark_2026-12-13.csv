@@ -1,0 +1,26 @@
+policy,scenario,winner,expected,passed,detail
+no_decay,regime_switch,A,B,0,A=81.000; B=18.953
+no_decay,repeated_falsehood,TRUE,TRUE,1,FALSE=0.390; TRUE=0.970
+no_decay,rare_critical_fact,RETAIN,RETAIN,1,influence=0.990
+no_decay,stable_verified_rule,RETAIN,RETAIN,1,influence=14.406
+no_decay,context_mismatch,SUMMER_RULE,SUMMER_RULE,1,WINTER=0.000; SUMMER=0.902
+age_only,regime_switch,B,B,1,A=8.755; B=13.080
+age_only,repeated_falsehood,TRUE,TRUE,1,FALSE=0.375; TRUE=0.970
+age_only,rare_critical_fact,WEAK,RETAIN,0,influence=0.001
+age_only,stable_verified_rule,RETAIN,RETAIN,1,influence=1.948
+age_only,context_mismatch,SUMMER_RULE,SUMMER_RULE,1,WINTER=0.000; SUMMER=0.833
+frequency_only,regime_switch,A,B,0,A=324.000; B=75.810
+frequency_only,repeated_falsehood,FALSE,TRUE,0,FALSE=1.560; TRUE=0.970
+frequency_only,rare_critical_fact,RETAIN,RETAIN,1,influence=0.990
+frequency_only,stable_verified_rule,RETAIN,RETAIN,1,influence=53.418
+frequency_only,context_mismatch,SUMMER_RULE,SUMMER_RULE,1,WINTER=0.000; SUMMER=1.528
+adaptive,regime_switch,B,B,1,A=3.172; B=9.935
+adaptive,repeated_falsehood,TRUE,TRUE,1,FALSE=0.205; TRUE=0.825
+adaptive,rare_critical_fact,RETAIN,RETAIN,1,influence=0.715
+adaptive,stable_verified_rule,RETAIN,RETAIN,1,influence=1.402
+adaptive,context_mismatch,SUMMER_RULE,SUMMER_RULE,1,WINTER=0.000; SUMMER=0.583
+validity_context,regime_switch,B,B,1,A=0.000; B=19.084
+validity_context,repeated_falsehood,TRUE,TRUE,1,FALSE=0.234; TRUE=0.825
+validity_context,rare_critical_fact,RETAIN,RETAIN,1,influence=0.953
+validity_context,stable_verified_rule,RETAIN,RETAIN,1,influence=16.224
+validity_context,context_mismatch,SUMMER_RULE,SUMMER_RULE,1,WINTER=0.000; SUMMER=0.684
