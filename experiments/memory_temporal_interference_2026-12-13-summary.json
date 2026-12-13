@@ -1,0 +1,75 @@
+{
+  "experiment": "memory-temporal-interference",
+  "date": "2026-12-13",
+  "status": "EXECUTED_LOCALLY",
+  "pre_change_steps": 100,
+  "post_change_steps": 100,
+  "results": [
+    {
+      "policy": "no_decay",
+      "error": 1,
+      "recovery": null
+    },
+    {
+      "policy": "exponential",
+      "tau": 5,
+      "error": 0.03,
+      "recovery": 4
+    },
+    {
+      "policy": "exponential",
+      "tau": 10,
+      "error": 0.06,
+      "recovery": 7
+    },
+    {
+      "policy": "exponential",
+      "tau": 20,
+      "error": 0.13,
+      "recovery": 14
+    },
+    {
+      "policy": "exponential",
+      "tau": 40,
+      "error": 0.26,
+      "recovery": 27
+    },
+    {
+      "policy": "exponential",
+      "tau": 80,
+      "error": 0.43,
+      "recovery": 44
+    },
+    {
+      "policy": "window",
+      "window": 5,
+      "error": 0.02,
+      "recovery": 3
+    },
+    {
+      "policy": "window",
+      "window": 10,
+      "error": 0.05,
+      "recovery": 6
+    },
+    {
+      "policy": "window",
+      "window": 20,
+      "error": 0.1,
+      "recovery": 11
+    },
+    {
+      "policy": "window",
+      "window": 40,
+      "error": 0.2,
+      "recovery": 21
+    },
+    {
+      "policy": "window",
+      "window": 80,
+      "error": 0.4,
+      "recovery": 41
+    }
+  ],
+  "caveat": "Deterministic single-cue toy model; not a model of LLM or human memory."
+}
