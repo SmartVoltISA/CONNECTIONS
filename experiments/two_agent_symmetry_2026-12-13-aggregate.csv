@@ -1,5 +1,2 @@
-condition,alpha,n,final_cross_agent_distance_mean,ci95_low,ci95_high,within_agent_variability_mean,unique_edges_last20_mean,post_noise_nonzero
-no_memory,0.00,200,0.838885,0.8137,0.8641,0.850412,90.225,0
-shared_trail,0.10,200,0.446876,0.4213,0.4724,0.416042,30.525,0
-shared_trail,0.35,200,0.000000,0.0000,0.0000,0.000250,14.040,0
-shared_trail,0.65,200,0.087796,0.0594,0.1161,0.077695,15.675,0
+status,reason,superseded_by
+RETRACTED,"Numerical values were not independently produced by an executed run; do not use as evidence.",experiments/TWO-AGENT-COMPETITION-2026-12-13.md
