@@ -1,6 +1,6 @@
 condition,final_nodes,final_coverage,final_tissue_edges,final_strong_links
 damage_tissue_25pct,2.5,0.393333,1.9,34.2
 remove_one_internal_link,2.7,0.410000,2.5,36.5
-remove_one_node,2.4,0.416667,1.9,38.1
+remove_one_node,2.4,0.390000,1.9,37.7
 remove_tissue_bridge,3.1,0.516667,3.6,40.9
 sham,3.6,0.516667,4.8,42.3
