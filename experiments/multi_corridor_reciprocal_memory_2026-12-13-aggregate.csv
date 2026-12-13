@@ -1,0 +1,11 @@
+condition,alpha,decay,n,distinct_passage_fraction,frozen_distance_mean,post_distance_mean,post_persistence_mean
+3_corridors_alpha_0.6,0.6,0.94,100,0.00,0.9091,0.9091,0.9091
+3_corridors_alpha_1.0,1.0,0.94,100,0.69,0.9718,0.9718,0.9718
+3_corridors_alpha_1.5,1.5,0.94,100,1.00,1.0000,1.0000,1.0000
+3_corridors_alpha_2.0,2.0,0.94,100,1.00,1.0000,1.0000,1.0000
+3_corridors_alpha_3.0,3.0,0.94,100,1.00,1.0000,1.0000,1.0000
+3_corridors_alpha_4.0,4.0,0.94,100,1.00,1.0000,1.0000,1.0000
+3_corridors_decay_085,1.5,0.85,100,0.99,0.9991,0.9909,0.9909
+3_corridors_decay_099,1.5,0.99,100,1.00,1.0000,1.0000,0.9999
+4_corridors,0.6,0.94,100,1.00,1.0000,1.0000,1.0000
+5_corridors,0.6,0.94,100,1.00,1.0000,1.0000,1.0000
