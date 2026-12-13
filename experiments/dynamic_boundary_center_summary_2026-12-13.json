@@ -1,0 +1,46 @@
+{
+  "benchmark": "dynamic boundary and emergent weighted center",
+  "synthetic_only": true,
+  "runs_per_mode": 300,
+  "steps_per_run": 360,
+  "modes": [
+    "fixed",
+    "dynamic_R",
+    "dynamic_RP"
+  ],
+  "metrics": [
+    {
+      "mode": "dynamic_R",
+      "mean_sep_inflow": 1.2311778507,
+      "mean_sep_balanced": 0.0314891462,
+      "mean_sep_loss": 0.8585534203,
+      "mean_center_shift_inflow_to_balanced": 0.2514636804,
+      "mean_center_shift_balanced_to_loss": 2.0190987331,
+      "mean_final_R": 0.650867917,
+      "mean_final_P": 0.55,
+      "bounded_rate": 1
+    },
+    {
+      "mode": "dynamic_RP",
+      "mean_sep_inflow": 1.2530538693,
+      "mean_sep_balanced": 0.0158858821,
+      "mean_sep_loss": 0.8896631591,
+      "mean_center_shift_inflow_to_balanced": 0.3722245402,
+      "mean_center_shift_balanced_to_loss": 2.4717742903,
+      "mean_final_R": 0.6587135305,
+      "mean_final_P": 0.6710191411,
+      "bounded_rate": 1
+    },
+    {
+      "mode": "fixed",
+      "mean_sep_inflow": 1.0517502074,
+      "mean_sep_balanced": 0.0269130995,
+      "mean_sep_loss": 1.0070512045,
+      "mean_center_shift_inflow_to_balanced": 0.292187176,
+      "mean_center_shift_balanced_to_loss": 1.9284024961,
+      "mean_final_R": 0.8,
+      "mean_final_P": 0.55,
+      "bounded_rate": 1
+    }
+  ]
+}
