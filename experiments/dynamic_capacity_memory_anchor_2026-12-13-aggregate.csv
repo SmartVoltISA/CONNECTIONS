@@ -1,0 +1,6 @@
+condition,n,stable_distinct_tail_fraction,distinct_passages_final_fraction,mean_first_stable_episode,post_divergence_last20_mean
+carry_memory_decay_0.85,100,1.00,1.00,2.29,1.000000
+carry_memory_decay_0.94,100,1.00,1.00,2.90,1.000000
+carry_memory_decay_0.99,100,0.99,1.00,3.73,1.000000
+reset_memory_continue_competition,100,1.00,1.00,6.46,0.999935
+disable_memory_after_change,100,0.00,0.00,,0.000000
