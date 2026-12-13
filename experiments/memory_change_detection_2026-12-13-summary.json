@@ -1,0 +1,73 @@
+{
+  "benchmark": "context-aware memory change detection",
+  "synthetic_only": true,
+  "parameters": {
+    "seeds_per_case": 500,
+    "steps": 180,
+    "shift_at": 80,
+    "return_at": 130,
+    "observation_noise": 0.05,
+    "evidence_window": 8,
+    "mismatch_threshold": 7
+  },
+  "cases": {
+    "stable": {
+      "runs": 500,
+      "mean_accuracy": 1,
+      "mean_accuracy_A": 1,
+      "runs_with_any_adaptation": 0,
+      "mean_adaptation_events": 0,
+      "false_adaptation_runs": 0
+    },
+    "transient": {
+      "runs": 500,
+      "mean_accuracy": 0.9992666666666666,
+      "mean_accuracy_A": 0.9992666666666666,
+      "runs_with_any_adaptation": 8,
+      "mean_adaptation_events": 0.032,
+      "false_adaptation_runs": 8
+    },
+    "abrupt": {
+      "runs": 500,
+      "mean_accuracy": 0.9576888888888889,
+      "mean_accuracy_A": 0.9576888888888889,
+      "runs_with_any_adaptation": 500,
+      "mean_adaptation_events": 1,
+      "false_adaptation_runs": 0,
+      "detection_rate": 1,
+      "mean_detection_delay_steps": 6.616
+    },
+    "recurrent": {
+      "runs": 500,
+      "mean_accuracy": 0.9167555555555555,
+      "mean_accuracy_A": 0.9167555555555555,
+      "runs_with_any_adaptation": 500,
+      "mean_adaptation_events": 2,
+      "false_adaptation_runs": 0,
+      "detection_rate": 1,
+      "mean_detection_delay_steps": 6.616,
+      "return_detection_rate": 1,
+      "mean_return_detection_delay_steps": 6.368
+    },
+    "context_interleave": {
+      "runs": 500,
+      "mean_accuracy": 1,
+      "mean_accuracy_A": 1,
+      "mean_accuracy_B": 1,
+      "runs_with_any_adaptation": 0,
+      "mean_adaptation_events": 0,
+      "false_adaptation_runs": 0
+    },
+    "local_shift_interleave": {
+      "runs": 500,
+      "mean_accuracy": 0.9580777777777778,
+      "mean_accuracy_A": 0.9161555555555555,
+      "mean_accuracy_B": 1,
+      "runs_with_any_adaptation": 500,
+      "mean_adaptation_events": 1,
+      "false_adaptation_runs": 0,
+      "detection_rate": 1,
+      "mean_detection_delay_steps": 13.092
+    }
+  }
+}
