@@ -1,0 +1,3 @@
+mode,nodes,coverage,tissue_edges,strong_links,largest_node_fraction,mean_node_size,edge_density,new_location_nodes,old_like_nodes,target_rebuilt_nodes
+closure,1.075,0.8475,0.025,362.5,0.84375,48.9875,0.204802,1.075,0,0
+random,6.15,0.80125,18.775,206.275,0.564583,12.005858,0.116540,4.975,0.7,0
