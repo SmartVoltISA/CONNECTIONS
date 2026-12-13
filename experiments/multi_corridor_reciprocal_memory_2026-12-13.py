@@ -100,7 +100,7 @@ def run_no_memory(seed, openings):
 def main():
     configs=[]
     for alpha in (0.6,1.0,1.5,2.0,3.0,4.0):
-        configs.append(("3_corridors_alpha_sweep",[1,5,9],alpha,0.94))
+        configs.append((f"3_corridors_alpha_{alpha}",[1,5,9],alpha,0.94))
     configs += [
         ("3_corridors_decay_085",[1,5,9],1.5,0.85),
         ("3_corridors_decay_099",[1,5,9],1.5,0.99),
