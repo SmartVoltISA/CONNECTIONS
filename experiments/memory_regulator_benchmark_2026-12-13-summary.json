@@ -1,0 +1,29 @@
+{
+  "benchmark": "toy deterministic memory influence benchmark",
+  "date": "2026-12-13",
+  "warning": "Not a model of human memory or LLM hallucination.",
+  "scenario_pass_counts": {
+    "no_decay": {
+      "passed": 4,
+      "total": 5
+    },
+    "age_only": {
+      "passed": 4,
+      "total": 5
+    },
+    "frequency_only": {
+      "passed": 3,
+      "total": 5
+    },
+    "adaptive": {
+      "passed": 5,
+      "total": 5
+    },
+    "validity_context": {
+      "passed": 5,
+      "total": 5
+    }
+  },
+  "validation": "Local script execution completed; 25 scenario-policy rows; assertions passed.",
+  "note": "validity_context receives explicit expiry metadata for the old regime."
+}
