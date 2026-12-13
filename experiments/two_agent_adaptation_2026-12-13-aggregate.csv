@@ -1,0 +1,6 @@
+condition,n,mean_route_A,mean_route_B,mean_unique_edges,final_route_overlap,final_route_edge_difference
+coupled,100,14.000,14.591,119.34,0.0623,26.12
+uncoupled,100,14.000,14.000,94.00,1.0000,0
+no_memory,100,14.000,14.000,14.00,1.0000,0
+solo_A,100,14.000,,94.00,,
+solo_B,100,,14.000,94.00,,
