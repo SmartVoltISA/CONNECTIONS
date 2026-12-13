@@ -1,0 +1,4 @@
+topology,n,post_noise_distance_mean,same_passage_fraction
+3_corridors,100,0.0000,1.0000
+4_corridors,100,0.0000,1.0000
+5_corridors,100,0.0000,1.0000
