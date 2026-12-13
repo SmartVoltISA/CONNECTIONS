@@ -1,0 +1,176 @@
+{
+  "experiment": "multi-corridor-reciprocal-memory",
+  "date": "2026-12-13",
+  "status": "EXECUTED_LOCALLY",
+  "grid": "11x11",
+  "barrier_column": 5,
+  "start": [
+    5,
+    0
+  ],
+  "goal": [
+    5,
+    10
+  ],
+  "noisy_episodes": 80,
+  "post_noise_episodes": 40,
+  "noise_scale": 0.18,
+  "memory_model": "Each agent stores and penalizes the other agent's used edges.",
+  "condition_groups": 13,
+  "seeds_per_group": 100,
+  "condition_seed_evaluations": 1300,
+  "results": [
+    {
+      "topology": "3 corridors",
+      "alpha": 0.6,
+      "decay": 0.94,
+      "n": 100,
+      "distinct_passage_fraction": 0,
+      "frozen_distance": 0.9090909,
+      "post_distance": 0.9090909,
+      "pairs": {
+        "5|5": 100
+      }
+    },
+    {
+      "topology": "3 corridors",
+      "alpha": 1,
+      "decay": 0.94,
+      "n": 100,
+      "distinct_passage_fraction": 0.69,
+      "frozen_distance": 0.9718182,
+      "post_distance": 0.9718182,
+      "pairs": {
+        "5|9": 36,
+        "1|5": 33,
+        "5|5": 31
+      }
+    },
+    {
+      "topology": "3 corridors",
+      "alpha": 1.5,
+      "decay": 0.94,
+      "n": 100,
+      "distinct_passage_fraction": 1,
+      "frozen_distance": 1,
+      "post_distance": 1,
+      "pairs": {
+        "1|5": 54,
+        "5|9": 46
+      }
+    },
+    {
+      "topology": "3 corridors",
+      "alpha": 2,
+      "decay": 0.94,
+      "n": 100,
+      "distinct_passage_fraction": 1,
+      "frozen_distance": 1,
+      "post_distance": 1,
+      "pairs": {
+        "5|9": 53,
+        "1|5": 47
+      }
+    },
+    {
+      "topology": "3 corridors",
+      "alpha": 3,
+      "decay": 0.94,
+      "n": 100,
+      "distinct_passage_fraction": 1,
+      "frozen_distance": 1,
+      "post_distance": 1,
+      "pairs": {
+        "1|5": 50,
+        "5|9": 50
+      }
+    },
+    {
+      "topology": "3 corridors",
+      "alpha": 4,
+      "decay": 0.94,
+      "n": 100,
+      "distinct_passage_fraction": 1,
+      "frozen_distance": 1,
+      "post_distance": 1,
+      "pairs": {
+        "1|5": 55,
+        "5|9": 45
+      }
+    },
+    {
+      "topology": "3 corridors",
+      "alpha": 1.5,
+      "decay": 0.85,
+      "n": 100,
+      "distinct_passage_fraction": 0.99,
+      "frozen_distance": 0.9990909,
+      "post_distance": 0.9909091,
+      "pairs": {
+        "5|9": 56,
+        "1|5": 43,
+        "5|5": 1
+      }
+    },
+    {
+      "topology": "3 corridors",
+      "alpha": 1.5,
+      "decay": 0.99,
+      "n": 100,
+      "distinct_passage_fraction": 1,
+      "frozen_distance": 1,
+      "post_distance": 1,
+      "pairs": {
+        "1|5": 50,
+        "5|9": 47,
+        "1|9": 3
+      }
+    },
+    {
+      "topology": "4 corridors",
+      "alpha": 0.6,
+      "decay": 0.94,
+      "n": 100,
+      "distinct_passage_fraction": 1,
+      "frozen_distance": 1,
+      "post_distance": 1,
+      "pairs": {
+        "3|7": 100
+      }
+    },
+    {
+      "topology": "5 corridors",
+      "alpha": 0.6,
+      "decay": 0.94,
+      "n": 100,
+      "distinct_passage_fraction": 1,
+      "frozen_distance": 1,
+      "post_distance": 1,
+      "pairs": {
+        "3|5": 53,
+        "5|7": 47
+      }
+    }
+  ],
+  "no_memory_controls": [
+    {
+      "topology": "3 corridors",
+      "n": 100,
+      "post_distance_mean": 0,
+      "same_passage_fraction": 1
+    },
+    {
+      "topology": "4 corridors",
+      "n": 100,
+      "post_distance_mean": 0,
+      "same_passage_fraction": 1
+    },
+    {
+      "topology": "5 corridors",
+      "n": 100,
+      "post_distance_mean": 0,
+      "same_passage_fraction": 1
+    }
+  ],
+  "conclusion": "Differentiation persists across 3-5 corridor graphs, but in the 3-corridor topology passage-level separation requires sufficient memory penalty relative to detour cost."
+}
