@@ -1,5 +1,5 @@
 mode,n,pre_noise_final_distance_mean,frozen_memory_zero_noise_distance_mean,post_noise_final_distance_mean,post_noise_mean_distance_episodes_11_40_mean,unique_edges_last20_post_mean
 none,200,0.8388848,0.0000000,0.0000000,0.0000000,14.000
-self,200,0.8501498,0.8736030,0.8736030,0.8530267,101.055
+self,200,0.8501498,0.8603785,0.8736030,0.8530267,101.055
 competition,200,1.0000000,1.0000000,1.0000000,1.0000000,28.070
 shared_positive,200,0.0551702,0.0000000,0.0000000,0.0000000,14.000
