@@ -1,0 +1,58 @@
+{
+  "experiment": "reciprocal-memory-hysteresis-after-reopening",
+  "date": "2026-12-13",
+  "status": "EXECUTED_LOCALLY",
+  "model": {
+    "grid": "11x11",
+    "initial_passages": [
+      1,
+      3,
+      5,
+      7,
+      9
+    ],
+    "barrier_column": 5,
+    "alpha": 0.6,
+    "noise_scale": 0.18,
+    "pre_episodes": 80,
+    "closure_episodes": 60,
+    "reopen_episodes": 60,
+    "noise_first_20_each_transition": true
+  },
+  "total_runs": 600,
+  "results": [
+    {
+      "decay": 0.85,
+      "n": 100,
+      "carry_restore": 0.79,
+      "reset_restore": 0.25,
+      "paired_gain": 0.54,
+      "carry_stable_distinct": 1,
+      "reset_stable_distinct": 1
+    },
+    {
+      "decay": 0.94,
+      "n": 100,
+      "carry_restore": 0.9,
+      "reset_restore": 0.29,
+      "paired_gain": 0.61,
+      "carry_stable_distinct": 1,
+      "reset_stable_distinct": 1
+    },
+    {
+      "decay": 0.99,
+      "n": 100,
+      "carry_restore": 0.87,
+      "reset_restore": 0.23,
+      "paired_gain": 0.64,
+      "carry_stable_distinct": 1,
+      "reset_stable_distinct": 0.98
+    }
+  ],
+  "conclusion": "Carrying reciprocal memory through closure and reopening substantially increases the probability of restoring the original agent-specific passage assignment. This is path dependence/hysteresis in the constructed route-choice model.",
+  "caveats": [
+    "One graph topology and one closure/reopening schedule.",
+    "The initial stochastic phase breaks symmetry.",
+    "Not evidence of a universal physical or biological law."
+  ]
+}
