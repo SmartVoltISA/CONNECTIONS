@@ -1,0 +1,4 @@
+variant,matched_bins,mean_abs_delta_R,mean_abs_delta_P,final_spin,final_R,final_P,final_plasma
+baseline_lagged,19,0.0073517388,0.0929825040,0.26765,0.63477,0.30040,0.02473
+fast_boundary_plasma,19,0.0005889813,0.0917516079,0.26738,0.61546,0.29282,0.00346
+fast_all_state_relaxation,19,0.0003162471,0.0168877904,0.26743,0.61546,0.29079,0.00346
