@@ -1,0 +1,4 @@
+scenario,runs,predictive_warning_rate,reactive_switch_rate,predictive_false_warning_rate,reactive_false_switch_rate,mean_predictive_warning_step,mean_reactive_switch_step,mean_predictive_lead
+gradual,1000,0.372,1.0,0.0,0.0,80.85215053763442,115.488,29.147849462365592
+stable,1000,0.078,0.0,0.078,0.0,110.21794871794872,,
+transient,1000,0.074,0.944,0.074,0.944,121.45945945945945,100.33262711864407,
