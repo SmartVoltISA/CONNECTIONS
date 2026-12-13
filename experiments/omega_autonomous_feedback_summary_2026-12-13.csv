@@ -1,0 +1,7 @@
+case,coupling,dynamic_feedback,disturbance,spin_pre_disturbance,spin_final,spin_change,R_pre,R_final,P_pre,P_final,plasma_pre,plasma_final,mean_spin_output,mean_total_outflow,max_abs_center,finite_and_bounded
+low_coupling_full_feedback,0.15,true,true,0.73467,0.77226,0.03760,0.53950,0.52279,0.22723,0.22725,0.02606,0.02617,0.00021,0.00058,0.01732,true
+medium_coupling_full_feedback,0.80,true,true,0.70336,0.71836,0.01500,0.54256,0.52599,0.35397,0.35747,0.02946,0.02969,0.00149,0.00139,0.00953,true
+high_coupling_full_feedback,1.80,true,true,0.63618,0.61301,-0.02318,0.54858,0.53025,0.49807,0.46547,0.03573,0.03427,0.00353,0.00269,0.00282,true
+medium_coupling_fixed_boundary,0.80,false,true,0.69421,0.69958,0.00538,0.80000,0.80000,0.50000,0.50000,0.03094,0.03103,0.00194,0.00169,0.00083,true
+medium_coupling_no_disturbance,0.80,true,false,0.70336,0.71910,0.01574,0.54256,0.52564,0.35397,0.35781,0.02946,0.02971,0.00147,0.00138,0.00969,true
+zero_spin_extraction_control,0.00,true,true,0.73998,0.78084,0.04086,0.53902,0.52228,0.19528,0.19154,0.02554,0.02561,0.00000,0.00044,0.01946,true
