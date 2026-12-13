@@ -1,0 +1,80 @@
+{
+  "coupled": {
+    "n": 100,
+    "mean_length_A": 14,
+    "mean_length_B": 14.590666666666666,
+    "mean_unique_edges": 119.34,
+    "mean_final_route_overlap": 0.06231213231213231,
+    "mean_final_route_edge_difference": 26.12,
+    "mean_B_route_switches": 59,
+    "mean_shared_memory_mass": 163.03421796574992
+  },
+  "uncoupled": {
+    "n": 100,
+    "mean_length_A": 14,
+    "mean_length_B": 14,
+    "mean_unique_edges": 94,
+    "mean_final_route_overlap": 1,
+    "mean_final_route_edge_difference": 0,
+    "mean_B_route_switches": 59,
+    "mean_shared_memory_mass": 0
+  },
+  "no_memory": {
+    "n": 100,
+    "mean_length_A": 14,
+    "mean_length_B": 14,
+    "mean_unique_edges": 14,
+    "mean_final_route_overlap": 1,
+    "mean_final_route_edge_difference": 0,
+    "mean_B_route_switches": 0,
+    "mean_shared_memory_mass": 0
+  },
+  "solo_A": {
+    "n": 100,
+    "mean_length_A": 14,
+    "mean_length_B": null,
+    "mean_unique_edges": 94,
+    "mean_final_route_overlap": null,
+    "mean_final_route_edge_difference": null,
+    "mean_B_route_switches": null,
+    "mean_shared_memory_mass": 0
+  },
+  "solo_B": {
+    "n": 100,
+    "mean_length_A": null,
+    "mean_length_B": 14,
+    "mean_unique_edges": 94,
+    "mean_final_route_overlap": null,
+    "mean_final_route_edge_difference": null,
+    "mean_B_route_switches": null,
+    "mean_shared_memory_mass": 0
+  },
+  "paired_coupled_minus_uncoupled": {
+    "mean_length_A": 0,
+    "mean_length_B": 0.5906666666666663,
+    "unique_edges": 25.34,
+    "final_route_overlap": -0.9376878676878677,
+    "final_route_edge_difference": 26.12,
+    "B_route_switches": 0
+  },
+  "design": {
+    "graph": "9x9 four-neighbor grid; vertical wall between columns 3/4 and 4/5 with crossings at rows 1 and 7",
+    "agents": {
+      "A": "exploiter: seeks edges reinforced by shared history",
+      "B": "explorer: avoids edges reinforced by shared history"
+    },
+    "memory": "private edge-use traces for each agent; shared trace when coupling is enabled; exponential decay 0.94 per episode",
+    "episodes_per_seed": 60,
+    "seeds": 100,
+    "controls": [
+      "uncoupled: private memory only, no shared cross-agent trace",
+      "no_memory: neither private nor shared memory",
+      "solo_A and solo_B: single-agent baselines"
+    ],
+    "limitations": [
+      "The graph is fixed; no new edges are created.",
+      "The agents are deterministic shortest-path policies with designed cost functions.",
+      "This tests a computational mechanism, not physical light/matter or cognition."
+    ]
+  }
+}
