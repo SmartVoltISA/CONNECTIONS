@@ -1,0 +1,31 @@
+{
+  "benchmark": "counter-rotating helical wave-field visual probe",
+  "synthetic_only": true,
+  "grid": [
+    100,
+    160,
+    110
+  ],
+  "time_samples": 4,
+  "parameters": {
+    "inner_radius": 0.72,
+    "outer_radius": 1.42,
+    "inner_width": 0.34,
+    "outer_width": 0.38,
+    "azimuthal_mode": 2,
+    "axial_wavenumber": 2.8,
+    "angular_frequency": 1
+  },
+  "results": {
+    "counter_rotating": {
+      "core_energy_fraction": 0.020660698,
+      "annulus_energy_fraction": 0.5143056959,
+      "peak_radius": 0.9111111111
+    },
+    "same_direction_control": {
+      "core_energy_fraction": 0.0273925802,
+      "annulus_energy_fraction": 0.4176543837
+    }
+  },
+  "limitation": "Prescribed concentric radial envelopes; no spontaneous center emergence claim."
+}
