@@ -1,0 +1,9 @@
+case,F,k,seed,initial_seed_count,omega,final_center_count,mean_v,sd_v,max_v,finite
+no_seed_control,0.035,0.065,12,0,0.0,0,1.976263e-323,0.0,1.976263e-323,True
+single_seed,0.035,0.065,12,1,0.0,20,0.04295512,0.091356,0.3924847,True
+distributed_seeds,0.035,0.065,12,24,0.0,51,0.08864341,0.114918,0.370748,True
+alternate_seed_layout,0.035,0.065,27,24,0.0,54,0.09060126,0.115438,0.3743699,True
+different_pattern_regime,0.025,0.06,12,24,0.0,58,0.1074442,0.101773,0.3554751,True
+replicating_pattern_regime,0.03,0.062,12,24,0.0,67,0.1126045,0.112671,0.3699358,True
+counter_rotation_medium,0.035,0.065,12,24,0.08,51,0.08866866,0.114916,0.3696021,True
+counter_rotation_strong,0.035,0.065,12,24,0.16,54,0.09198871,0.115655,0.38309,True
